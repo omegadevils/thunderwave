@@ -53,6 +53,21 @@ public class UIManager : MonoBehaviour
         Instance = this;
 
         BindButtons();
+        ApplyChineseFontToHud();
+    }
+
+    private static Font GetUIFont()
+    {
+        Font uiFont = Resources.Load<Font>("Fonts/kaiu");
+        if (uiFont == null) uiFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        if (uiFont == null) uiFont = Resources.GetBuiltinResource<Font>("Arial.ttf");
+        return uiFont;
+    }
+
+    private void ApplyChineseFontToHud()
+    {
+        Font uiFont = GetUIFont();
+        if (uiFont != null && bombText != null) bombText.font = uiFont;
     }
 
     private void Start()
@@ -253,8 +268,7 @@ public class UIManager : MonoBehaviour
         textRect.offsetMax = Vector2.zero;
 
         Text warningText = textObj.GetComponent<Text>();
-        Font uiFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-        if (uiFont == null) uiFont = Resources.GetBuiltinResource<Font>("Arial.ttf");
+        Font uiFont = GetUIFont();
         warningText.font = uiFont;
         warningText.text = "⚠ WARNING // 偵測到巨大敵方旗艦反應 ⚠";
         warningText.fontSize = 32;
@@ -289,8 +303,7 @@ public class UIManager : MonoBehaviour
         panelRect.offsetMax = Vector2.zero;
         skillSelectPanel.GetComponent<Image>().color = new Color(0.03f, 0.06f, 0.14f, 0.92f);
 
-        Font uiFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-        if (uiFont == null) uiFont = Resources.GetBuiltinResource<Font>("Arial.ttf");
+        Font uiFont = GetUIFont();
 
         GameObject titleObj = new GameObject("SkillTitle", typeof(RectTransform), typeof(Text));
         titleObj.transform.SetParent(skillSelectPanel.transform, false);

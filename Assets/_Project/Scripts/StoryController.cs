@@ -270,7 +270,8 @@ public class StoryController : MonoBehaviour
             return;
         }
 
-        Font uiFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        Font uiFont = Resources.Load<Font>("Fonts/kaiu");
+        if (uiFont == null) uiFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         if (uiFont == null) uiFont = Resources.GetBuiltinResource<Font>("Arial.ttf");
 
         // 全螢幕點擊推進按鈕 + 深色半透明背景
