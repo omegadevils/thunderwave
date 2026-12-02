@@ -2,13 +2,8 @@
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class SetupPlayerPrefab
 {
-    static SetupPlayerPrefab()
-    {
-        EditorApplication.delayCall += ExecuteSetup;
-    }
 
     [MenuItem("ThunderFighter/Setup Player Prefab")]
     public static void ExecuteSetup()

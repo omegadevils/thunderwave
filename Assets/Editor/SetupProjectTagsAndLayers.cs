@@ -2,13 +2,8 @@
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class SetupProjectTagsAndLayers
 {
-    static SetupProjectTagsAndLayers()
-    {
-        EditorApplication.delayCall += EnsureTagsAndLayers;
-    }
 
     [MenuItem("ThunderFighter/Setup Tags and Layers")]
     public static void EnsureTagsAndLayers()

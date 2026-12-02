@@ -3,13 +3,8 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 
-[InitializeOnLoad]
 public static class SetupCanvasAndUI
 {
-    static SetupCanvasAndUI()
-    {
-        EditorApplication.delayCall += EnsureUI;
-    }
 
     [MenuItem("ThunderFighter/Setup Full UI & Canvas")]
     public static void EnsureUI()

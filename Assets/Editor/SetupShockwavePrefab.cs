@@ -3,13 +3,8 @@ using System.IO;
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class SetupShockwavePrefab
 {
-    static SetupShockwavePrefab()
-    {
-        EditorApplication.delayCall += EnsureShockwavePrefab;
-    }
 
     [MenuItem("ThunderFighter/Setup Shockwave Effect Prefab")]
     public static void EnsureShockwavePrefab()

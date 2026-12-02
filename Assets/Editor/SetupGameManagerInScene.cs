@@ -2,13 +2,8 @@
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class SetupGameManagerInScene
 {
-    static SetupGameManagerInScene()
-    {
-        EditorApplication.delayCall += EnsureGameManager;
-    }
 
     [MenuItem("ThunderFighter/Setup GameManager in Scene")]
     public static void EnsureGameManager()

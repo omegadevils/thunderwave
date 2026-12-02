@@ -120,6 +120,7 @@ public class BackgroundScroller : MonoBehaviour
 
         horizontalQuadRenderer = horizontalQuad.GetComponent<Renderer>();
         Shader unlitShader = Shader.Find("Unlit/Texture");
+        if (unlitShader == null) unlitShader = Shader.Find("Sprites/Default");
         if (unlitShader != null)
         {
             horizontalQuadRenderer.material = new Material(unlitShader);

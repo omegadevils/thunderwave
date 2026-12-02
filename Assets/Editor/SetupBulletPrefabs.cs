@@ -2,13 +2,8 @@
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class SetupBulletPrefabs
 {
-    static SetupBulletPrefabs()
-    {
-        EditorApplication.delayCall += EnsurePrefabs;
-    }
 
     [MenuItem("ThunderFighter/Setup Bullet & Player Prefabs")]
     public static void EnsurePrefabs()

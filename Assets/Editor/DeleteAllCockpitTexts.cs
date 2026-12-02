@@ -2,13 +2,8 @@
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class DeleteAllCockpitTexts
 {
-    static DeleteAllCockpitTexts()
-    {
-        EditorApplication.delayCall += ExecuteDelete;
-    }
 
     [MenuItem("ThunderFighter/Delete All Cockpit Texts")]
     public static void ExecuteDelete()

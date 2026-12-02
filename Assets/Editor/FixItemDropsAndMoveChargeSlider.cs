@@ -3,13 +3,8 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 
-[InitializeOnLoad]
 public static class FixItemDropsAndMoveChargeSlider
 {
-    static FixItemDropsAndMoveChargeSlider()
-    {
-        EditorApplication.delayCall += ExecuteFix;
-    }
 
     [MenuItem("ThunderFighter/Fix Item Drops & Move Charge Slider")]
     public static void ExecuteFix()

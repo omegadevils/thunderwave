@@ -4,13 +4,8 @@ using System.Reflection;
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class SetupPortraitDisplayAndPlayer
 {
-    static SetupPortraitDisplayAndPlayer()
-    {
-        EditorApplication.delayCall += ExecuteSetup;
-    }
 
     [MenuItem("ThunderFighter/Setup Portrait 9:16 & Position Player")]
     public static void ExecuteSetup()

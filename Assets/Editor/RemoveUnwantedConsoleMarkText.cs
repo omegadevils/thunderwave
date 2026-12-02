@@ -2,13 +2,8 @@
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class RemoveUnwantedConsoleMarkText
 {
-    static RemoveUnwantedConsoleMarkText()
-    {
-        EditorApplication.delayCall += ExecuteRemove;
-    }
 
     [MenuItem("ThunderFighter/Clean Unwanted Text")]
     public static void ExecuteRemove()

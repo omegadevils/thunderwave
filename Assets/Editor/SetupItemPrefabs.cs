@@ -3,13 +3,8 @@ using System.IO;
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class SetupItemPrefabs
 {
-    static SetupItemPrefabs()
-    {
-        EditorApplication.delayCall += ExecuteSetup;
-    }
 
     [MenuItem("ThunderFighter/Setup Item Prefabs")]
     public static void ExecuteSetup()

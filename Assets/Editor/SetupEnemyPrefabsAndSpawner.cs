@@ -3,13 +3,8 @@ using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class SetupEnemyPrefabsAndSpawner
 {
-    static SetupEnemyPrefabsAndSpawner()
-    {
-        EditorApplication.delayCall += ExecuteSetup;
-    }
 
     [MenuItem("ThunderFighter/Setup Enemy Prefabs & Spawner")]
     public static void ExecuteSetup()

@@ -4,13 +4,8 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 
-[InitializeOnLoad]
 public static class SetupSpaceBackgroundAndCockpit
 {
-    static SetupSpaceBackgroundAndCockpit()
-    {
-        EditorApplication.delayCall += ExecuteSetup;
-    }
 
     [MenuItem("ThunderFighter/Setup Space Background & Cockpit Frame")]
     public static void ExecuteSetup()

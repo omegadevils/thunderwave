@@ -2,13 +2,8 @@
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class SetupBoundaryVisualizer
 {
-    static SetupBoundaryVisualizer()
-    {
-        EditorApplication.delayCall += EnsureBoundaryVisualizer;
-    }
 
     [MenuItem("ThunderFighter/Setup Boundary Visualizer")]
     public static void EnsureBoundaryVisualizer()

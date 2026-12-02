@@ -2,13 +2,8 @@
 using UnityEditor;
 using UnityEngine;
 
-[InitializeOnLoad]
 public static class ResizeAllGameEntities
 {
-    static ResizeAllGameEntities()
-    {
-        EditorApplication.delayCall += ExecuteResize;
-    }
 
     [MenuItem("ThunderFighter/Resize All Game Entities & Lengthen Game")]
     public static void ExecuteResize()
